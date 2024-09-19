@@ -1,8 +1,4 @@
-# Guía de comandos
-
-En esta sección se detallan los comandos disponibles, su uso y los parámetros requeridos.
-
-## Comando: `/SetRagdollInfo`
+# Comando: `/SetRagdollInfo`
 
 - **Descripción**: Este comando permite crear cadaveres para roles médicos o ambientaciones.
 - **Uso**: `/SetRagdollInfo <nombre> <motivo_muerte>`
@@ -19,7 +15,7 @@ En esta sección se detallan los comandos disponibles, su uso y los parámetros 
 
 ---
 
-## Comando: `/PlaySound`
+# Comando: `/PlaySound`
 
 - **Descripción**: Reproduce un sonido para todos los jugadores (si no se introduce rango) o para los jugadores en el rango.
 - **Uso**: `/PlaySound <sound> <range>`
@@ -33,7 +29,7 @@ En esta sección se detallan los comandos disponibles, su uso y los parámetros 
 
 ---
 
-## Comando: `/ScreenShake`
+# Comando: `/ScreenShake`
 
 - **Descripción**: Shakes the screen of everyone in the specified range. Specify the amplitude, the frequency and the radius for it to work.
 - **Uso**: `/ScreenShake <time(seconds)> <amplitude> <frequency> <radius>`
@@ -49,7 +45,7 @@ En esta sección se detallan los comandos disponibles, su uso y los parámetros 
 
 ---
 
-## Comando: `/LocalEvent`
+# Comando: `/LocalEvent`
 
 - **Descripción**: Haz un evento IC de administrador que sólo pueda ser escuchado dentro de un radio determinado.
 - **Uso**: `/LocalEvent <mensaje> <radio>` 
@@ -63,7 +59,7 @@ En esta sección se detallan los comandos disponibles, su uso y los parámetros 
 
 ---
 
-## Comando: `/event`
+# Comando: `/event`
 
 - **Descripción**: Haz un evento IC de administrador. Se lee en todo el servidor. Usalo solo en casos necesarios.
 - **Uso**: `/event message`
@@ -75,7 +71,7 @@ En esta sección se detallan los comandos disponibles, su uso y los parámetros 
     ```
 ---
 
-## Comando: `/PermanentPropDescriptionAdd`
+# Comando: `/PermanentPropDescriptionAdd`
 
 - **Descripción**: Añade una descripción permanente a un prop.
 - **Uso**: `/PermanentPropDescriptionAdd <title> <description>` 
@@ -91,7 +87,7 @@ En esta sección se detallan los comandos disponibles, su uso y los parámetros 
 
 ---
 
-## Comando: `/StaticCharActionAdminSet`
+# Comando: `/StaticCharActionAdminSet`
 
 - **Descripción**: Asigna una acción estática a un personaje.
 - **Alias**: `/sasa` & `SetAdminAction`
@@ -107,7 +103,7 @@ En esta sección se detallan los comandos disponibles, su uso y los parámetros 
 
 ---
 
-## Comando: `/notify`
+# Comando: `/notify`
 
 - **Descripción**: @notifyPlayer
 - **Uso**: `/notify character text`
@@ -122,7 +118,7 @@ En esta sección se detallan los comandos disponibles, su uso y los parámetros 
 
 ---
 
-## Comando: `/SetJumpPower`
+# Comando: `/SetJumpPower`
 
 - **Descripción**: Edita el valor de salto de un personaje.
 - **Uso**: `/setjumppower character value`
@@ -137,7 +133,7 @@ En esta sección se detallan los comandos disponibles, su uso y los parámetros 
 
 --- 
 
-## Comando: `/SetRunSpeed`
+# Comando: `/SetRunSpeed`
 
 - **Descripción**: Edita la velocidad al correr de un personaje.
 - **Uso**: `/setrunspeed character value`
@@ -151,7 +147,7 @@ En esta sección se detallan los comandos disponibles, su uso y los parámetros 
     ```
 ---
 
-## Comando: `/SetWalkSpeed`
+# Comando: `/SetWalkSpeed`
 
 - **Descripción**: Edita la velocidad al andar de un personaje.
 - **Uso**: `/setwalkspeed character value`
@@ -166,5 +162,3 @@ En esta sección se detallan los comandos disponibles, su uso y los parámetros 
     ```
 
 ---
-
-Esta guía cubre algunos de los comandos más comunes en el proyecto. Cada uno puede tener diferentes parámetros según la necesidad.
