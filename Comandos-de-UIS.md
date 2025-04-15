@@ -9,7 +9,7 @@
 - **Argumentos**:  message
 - **Uso**: `/Broadcast "Hola Ciudad"`
 - **Permisos necesarios**: Tener dispositivo de retransmisión
-- 
+
 # Comando /LocalBroadcast
 - **Descripción**: 
 - **Argumentos**:  broadcast, range
