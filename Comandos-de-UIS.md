@@ -1,5 +1,5 @@
 # Comando /AcabarRetransmision
-- **Descripción** : Desactiva la retransmisión.
+- **Descripción** : Desactiva la retransmisión de TV en curso.
 - **Argumentos** : Ninguno
 
 # Comando /Broadcast
