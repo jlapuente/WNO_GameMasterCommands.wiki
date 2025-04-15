@@ -1,6 +1,6 @@
 # Comando /AcabarRetransmision
-*     **Descripción**: Desactiva la retransmisión.
-*     **Argumentos**: Ninguno
+*     **Descripción** : Desactiva la retransmisión.
+*     **Argumentos** : Ninguno
 
     Broadcast
     Descripción:
